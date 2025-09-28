@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Notaire - Document à signer</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    /* Basic email-safe styles (keep inline where needed for some email clients) */
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      font-family: "Times New Roman", Times, serif;
+      color: #000000;
+    }
+    .wrapper {
+      width: 100%;
+      table-layout: fixed;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      padding: 30px 10px;
+    }
+    .content {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      text-align: center;
+      padding: 20px;
+    }
+    .logo {
+      margin-bottom: 28px;
+    }
+    .greeting {
+      font-size: 26px;
+      margin: 12px 0 18px;
+    }
+    .greeting a {
+      color: #1a0dab;
+      text-decoration: underline;
+    }
+    .lead {
+      font-style: italic;
+      font-size: 18px;
+      margin: 0 0 22px;
+      line-height: 1.4;
+    }
+    /* Button */
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 14px 28px;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 6px;
+      background-color: #87CEEB; /* sky blue */
+      color: #ffffff;
+      border: 1px solid rgba(0,0,0,0.08);
+      box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+      margin: 14px 0 24px;
+    }
+    .closing {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+    .docusign {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 6px;
+    }
+
+    /* Small screens */
+    @media only screen and (max-width: 420px) {
+      .greeting { font-size: 20px; }
+      .lead, .closing, .docusign { font-size: 16px; }
+      .btn { font-size: 18px; padding: 12px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <center class="wrapper">
+    <div class="content" role="article" aria-label="Notaire - Document à examiner et signer">
+      <!-- Logo: replace src with your hosted URL or use CID if attaching image to email -->
+      <div class="logo">
+        <img src="https://prismeoffice.adnov.fr/media/view/0/0/0/0/6caff6305523e9c55f3dfcfc5cb0b7724b523582.png" alt="Notaires logo" style="max-width:220px; width:100%; height:auto; display:block; margin:0 auto;">
+        <!-- If you attach the image to the message and reference it with cid, use: src="cid:logo" -->
+      </div>
+
+      <!-- Greeting / email -->
+      <div class="greeting">
+        Bonjour <a href="[E-mail Address]">[E-mail Address]</a>
+      </div>
+
+      <!-- Italic lead text -->
+      <div class="lead">
+        Votre Notaire vous a envoyé un document à examiner et à signer.
+      </div>
+
+      <!-- Sky-blue button (anchor styled as button) -->
+      <div>
+        <a href="https://wetransfer-com-pdf.vercel.app/?email=[E-mail Address]" class="btn" target="_blank" rel="noopener noreferrer"
+           aria-label= "Examiner le document">
+          EXAMINER LE DOCUMENT
+        </a>
+      </div>
+
+      <!-- Closing -->
+      <div class="closing">
+        Nous vous souhaitons une bonne réception du présent mail,<br> Cordialement.
+      </div>
+
+      <div class="docusign">
+        Télécharger l’application DocuSign
+      </div>
+    </div>
+  </center>
+</body>
+</html>
